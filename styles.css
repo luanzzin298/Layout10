@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    background-color: #333;
+    font-family: Arial, sans-serif;
+}
+.container {
+    display: grid;
+    grid-template-columns: 150px 490px 100px 100px;
+    grid-template-rows: 90px 380px 145px 90px;
+    width: 845px;
+    height: 705px; 
+    padding: 10px;
+    box-sizing: border-box;
+    position: relative;
+    margin: 20px auto;
+    background-color: #333;
+}
+.box1 {
+    background-color: #f44336;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    grid-column: 1 / 5;
+    grid-row: 1;
+}
+.box2 {
+    background-color: #3949ab;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border: 10px solid white;
+    box-sizing: border-box;
+    grid-column: 1;
+    grid-row: 2 / 4;
+}
+.box3 {
+    background-color: #f59c00;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    grid-column: 2;
+    grid-row: 2;
+}
+.box4 {
+    background-color: #fcca00;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    grid-column: 3;
+    grid-row: 2;
+}
+.box5 {
+    background-color: #00bfd4;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    grid-column: 4;
+    grid-row: 2;
+}
+.box6 {
+    background-color: #43a047;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    grid-column: 2 / 3; 
+    grid-row: 3;
+}
